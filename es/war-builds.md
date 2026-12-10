@@ -46,7 +46,6 @@ DISCLAIMER – this build is recommended only as an entry-level stepping stone t
 
 PREREQUISITES – Access to Felicity Farseer is required, and will enable you to engineer your Power Plant, Thrusters, Frame shift Drive and Sensors.  You will need to donate 1x meta alloy, a commodity which can be purchased from Fleet Carriers, for access to Felicity Farseer's engienering workshop.  Once access is acquired you will need to obtain the following engineering materials:
 
-    ```
     7x Iron
     3x Hybrid Capacitors
     2x Heat Vanes
@@ -56,22 +55,17 @@ PREREQUISITES – Access to Felicity Farseer is required, and will enable you to
     5x Grid Resistors
     1x Chromium
     1x Mechanical Components
-    ```
 
 If you wish to engineer your sensors for long range you will also need these further materials:
 
-    ```
     3x Iron
     2x Hybrid capacitors
     1x Unexpected Emission Data
-    ```
 
 USING THIS BUILD – You will need to run cold to avoid detection, by turning off the Frame Shift Drive, Repair Limpet Controller, Auto Field Maintenance Unit, one Heatsink Launcher, and the Cargo Hatch when not in use. Retreat to the asteroid belt near the Titan where enemy ships will not follow, before turning any of these back on for repairs.  You will also need to synthesize heatsinks to stay in titan space for any length of time, so it would be prudent to stock up on a lagre quantity of the following:
 
-    ```
     Basic Conductors
     Heat Conduction Wiring
-    ```
 
 - Armaments: 3x class 3 AX and 2s class 2 Missile Racks
 - 1x Guaridan Nanite Torpoedo Pylon
