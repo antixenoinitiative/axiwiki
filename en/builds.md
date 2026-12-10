@@ -2,7 +2,7 @@
 title: Recommended Builds
 description: Recommended Anti-Xeno Ship Builds
 published: true
-date: '2026-11-23T23:44:15.004Z'
+date: '2026-12-10T05:15:03.577Z'
 tags:
   - builds
 editor: markdown
@@ -57,7 +57,7 @@ When starting out, stick to the tried and true. These are our Meta picks. The mo
   - Firepower: ⭐⭐⭐⭐
 
 
-> Recommended: [Meta Build](https://edsy.org/#/L=J900000H4C0S40,LYS10LYS10L3I10LXC10LXC10EhtH07P_W0,CjwG-2G002P000S_00CjwG-2G002P000S_00CjwG-2G002P000S_00CjwG-2G002P000S_00,9onG05I_W0AAAG03K_W0APoG05I_W0AdtG05J_W0AtyJ03G_W0B8gG03L_W0BLeG05G_W0Bb600,15OG05I_W015OG05I_W015OG05I_W0,25T006kK20072000Iw2020n001-D00,Meta_0AX_0Chieftan,AXIN)  {.is-success}
+> Recommended: [Meta Build](https://edsy.org/#/L=K900000H4C0S40,LYS10LYS10L3I10LXC10LXC10EhtH07P_W0,CjwG-2G002P000S_00CjwG-2G002P000S_00CjwG-2G002P000S_00CjwG-2G002P000S_00,9onG05I_W0AAAG03K_W0APoG05I_W0AdtG05J_W0AtyJ03G_W0B8gG03L_W0BLeG05G_W0Bb600,15OG05I_W015OG05I_W015OG05I_W0,25T006kK20072000Iw2020n001-D00,Meta_0AX_0ChieftaIn,AXIN)  {.is-success}
 
 :::
 
