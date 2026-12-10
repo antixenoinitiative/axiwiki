@@ -2,7 +2,7 @@
 title: Thargoid Specifications
 description: Details specs of Thargoid Interceptors
 published: true
-date: '2026-11-24T11:47:41.075Z'
+date: '2026-12-10T05:09:27.370Z'
 tags:
   - thargoids
   - interceptors
@@ -46,7 +46,7 @@ Please note that HP and damage values are approximately calculated based on test
 | **Kill reward** | 8,000,000Cr  | 24,000,000Cr | 40,000,000Cr | 60,000,000Cr | 15,000,000Cr |
 | **Total HP** | 810 | 1800 | 2500 | 3240 | 1170 |
 | **Heart HP** | 38  | 70  | 70  | 140 | N/A |
-| **Armour Rating** | 100 | 140 | 175 | 220 | 130 |
+| **Armour Rating** | 100 | 130 | 175 | 220 | 130 |
 | **Human Weapon Resistance** | 99% | 99% | 99% | 99% | 99% |
 | **Passive Regen Speed %/s** | 0.4 | 0.4 | 0.4 | 0.4 | N/A |
 | **Passive Regen Speed HP/s.** | 3.2 | 7.2 | 10  | 12.8 | N/A |
