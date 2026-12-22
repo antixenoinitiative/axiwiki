@@ -2,7 +2,7 @@
 title: Interceptors
 description: About Thargoid Interceptors
 published: true
-date: '2026-11-24T22:56:57.519Z'
+date: '2026-12-22T22:32:50.603Z'
 tags:
   - thargoids
   - interceptors
@@ -55,7 +55,7 @@ The Basilisk has a similar model to the Cyclops, with its distinguishing feature
 **Payout**: 24,000,000 Cr
 
 ## **Medusa**
-![interceptor_medusa.png](/img/thargoids/interceptor-medusa.png =250x){.align-right}The Medusa variant was first witnessed on December 14, 3303 while attacking three stations. The Medusa is a greatly enhanced version of the Basiliks with much higher overall damage output and an extra heart. However the Medusa once again moves at the same speed as a Cyclops.
+![interceptor_medusa.png](/img/thargoids/interceptor-medusa.png =250x){.align-right}The Medusa variant was first witnessed on December 14, 3303 while attacking three stations. The Medusa is a greatly enhanced version of the Basilisks with much higher overall damage output and an extra heart. However the Medusa once again moves at the same speed as a Cyclops.
 
 Not only is the Medusa a more vibrant red and black color, it also sports an array of sharp spine-like appendages that protrude from each petal and in-front of the canopy. This gives the Medusa variant a very menacing appearance.
 
